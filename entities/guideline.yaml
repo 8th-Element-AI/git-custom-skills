@@ -1,0 +1,24 @@
+name: guideline
+description: "Holds raw guideline fragments and the aggregated output produced by GuidelineAggregationSkill."
+fields:
+  - name: texts
+    type: array
+    item_type: string
+    description: "List of raw guideline or policy text fragments to aggregate."
+    required: false
+
+  - name: fragments
+    type: array
+    item_type: string
+    description: "Alias for texts — accepted for backward compatibility."
+    required: false
+
+  - name: context
+    type: string
+    description: "Optional context or domain note appended to the aggregation prompt."
+    required: false
+
+  - name: aggregated_summary
+    type: string
+    description: "The consolidated guideline document produced by the skill."
+    required: false

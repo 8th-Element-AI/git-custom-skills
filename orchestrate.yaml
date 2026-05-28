@@ -1,0 +1,11 @@
+name: guideline_aggregation_skill
+version: 1.0.0
+type: llm
+description: "Aggregates multiple guideline or policy fragments into one coherent summary using an LLM."
+
+skill:
+  module: skill.py
+  class: GuidelineAggregationSkill
+
+entity_schemas:
+  - file: entities/guideline.yaml
