@@ -1,4 +1,5 @@
 name: guideline
+table_name: guideline
 description: "Holds raw guideline fragments and the aggregated output produced by GuidelineAggregationSkill."
 fields:
   - name: texts
