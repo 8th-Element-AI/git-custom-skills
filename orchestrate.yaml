@@ -1,11 +1,11 @@
-name: guideline_aggregation_skill
+name: guideline_formatter_skill
 version: 1.0.0
-type: llm
-description: "Aggregates multiple guideline or policy fragments into one coherent summary using an LLM."
+type: logic
+description: "Applies structural numbering and normalisation to LLM-extracted guideline text."
 
 skill:
   module: skill.py
-  class: GuidelineAggregationSkill
+  class: GuidelineFormatterSkill
 
 entity_schemas:
   - file: entities/guideline.yaml

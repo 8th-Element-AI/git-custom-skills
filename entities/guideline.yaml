@@ -1,6 +1,6 @@
 name: guideline
 table_name: guideline
-description: "Holds raw guideline fragments and the aggregated output produced by GuidelineAggregationSkill."
+description: "Holds raw guideline fragments and the outputs produced by the guideline processing pipeline."
 columns:
   id: "TEXT"
   _type: "TEXT"
@@ -8,3 +8,5 @@ columns:
   fragments: "JSONB"
   context: "TEXT"
   aggregated_summary: "TEXT"
+  formatted_output: "TEXT"
+  final_document: "TEXT"
